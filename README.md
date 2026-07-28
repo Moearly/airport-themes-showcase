@@ -47,7 +47,8 @@ npm install && npm start
 |------|------|:----:|:----:|
 | AppleId 发卡 | 美区账号池 / 教程内领取 | **$149** | 在售 |
 | Pay2ai | USDT-TRC20 + 聚合支付 | **$99** | 在售 |
-| XiGuaPay | 西瓜支付 | **$79** | 即将 |
+| XiGuaPay | 西瓜支付 | **$79** | 在售 |
+| KnowledgeSync | 教程/知识库同步 | **$79** | 在售 |
 | 插件三件套 | AppleId + Pay2ai + XiGuaPay | **$269** | 在售 |
 
 安装：拷到 Xboard `plugins/` → 后台启用 → 粘贴交付包内校验密钥。
